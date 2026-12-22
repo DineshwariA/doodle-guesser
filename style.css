@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Comic Neue", "Comic Sans MS", cursive;
+  color: #14213d;
+  background-color: #eaf2ff;
+  background-image: linear-gradient(#c5d8f7 1px, transparent 1px),
+                    linear-gradient(90deg, #c5d8f7 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+main { text-align: center; padding: 16px; }
+canvas {
+  width: min(280px, 90vw);
+  aspect-ratio: 1;
+  background: #fff;
+  border: 3px solid #14213d;
+  border-radius: 6px;
+  touch-action: none;
+  cursor: crosshair;
+}
+#guess { font-size: 1.5rem; min-height: 2em; }
+button {
+  font: inherit;
+  padding: 10px 20px;
+  color: #fff;
+  background: #1d4ed8;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}

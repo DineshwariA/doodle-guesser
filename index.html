@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doodle guesser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Doodle guesser</h1>
+    <p id="hint"></p>
+    <canvas id="pad" width="280" height="280" aria-label="Drawing area"></canvas>
+    <p id="guess" aria-live="polite">Loading model…</p>
+    <button id="clear">Clear drawing</button>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
